@@ -1,0 +1,37 @@
+{
+ "hahu_home": {
+  "status": 403,
+  "len": 5295,
+  "final": "https://www.hasznaltauto.hu/"
+ },
+ "hahu_list": {
+  "status": 403,
+  "len": 8219,
+  "final": "https://www.hasznaltauto.hu/talalatilista/PDNH2U6LO2NTAEH5C56QDZXBURRNWTIX6GZFXHJRDGBWUILRESAYW47S54OYDILSJTGIM6O5PHOBSAOP636MH4K5ZZMQH3VKIF47CB3M3OZZFLE45WTP6C3HGVMNBFIEEXOUMQGKTG5YEMT2YNLXA5SEROVEC3ZW3Q7TQ25FGZHHV5C6FRS6EEEKHCQR5T6YUG55TE7JX6NZV7TJVK7EL3LD257PF7H6OWEI2NAFFACZ3IKQ4AC77EB4THOSSKZF37GXEFXEOSLPGIDHWNOAIOK73P5HJFEBWXUEDRJVLZUVQM2MWOYPEOHFTTBOUEKD2FOVINE7SICOUTV5G7PJ6W2BISYPEUD6WXBN7W2MLEJL4ZPWAE6SVMARFI3K5IGXHMIA5NAC6AZ4Q4O2PO5OKDPIFFSUNG6FEM5IP5KAY5Q4EFH3MUFOV4RNLO4AWSV6SALZIYTBF4UPXBN6UC6AJJNYFHE4IQ42CBZ6APO2KFKNAQJF7X4H7MTN57JGISVMK663K5AE4JEY5J2RNMXGEAJKKE2WA25JNPIZSC2GCR76HDWR57H5D367UPBSXPBI34EXUAZVIZ572YS74PU2EG2ZG4LRQHZAR6XBKRJXOGIZVZT7AA6XR3RKQEJSO4D6NU7356ZUTMBWVC5IQWJBK2UHUJJ6B4POZHJMFT3EVOGZK4GAMG4TW56FC3KQQ7JYWDHX7BJNOV7A"
+ },
+ "hahu_ad": {
+  "status": 403,
+  "len": 5549,
+  "final": "https://www.hasznaltauto.hu/szemelyauto/suzuki/swift/suzuki_swift_sedan_1.3_glx-23780719"
+ },
+ "jofogas_list": {
+  "status": 403,
+  "len": 919,
+  "final": "https://auto.jofogas.hu/borsod-abauj-zemplen/auto?max_price=800000"
+ },
+ "kocsi_list": {
+  "status": 200,
+  "len": 257299,
+  "final": "https://kocsi.hu/hasznaltauto/borsod-abauj-zemplen-megye"
+ },
+ "kocsi_search": {
+  "status": 200,
+  "len": 674616,
+  "final": "https://kocsi.hu/kereso/reszletes"
+ },
+ "joautok_list": {
+  "status": 429,
+  "len": 21237,
+  "final": "https://joautok.hu/kereses/borsod-abauj-zemplen-megye"
+ }
+}
